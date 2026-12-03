@@ -1,0 +1,3239 @@
+material Aruco/Tag0
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_0.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag1
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_1.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag2
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_2.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag3
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_3.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag4
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_4.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag5
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_5.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag6
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_6.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag7
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_7.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag8
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_8.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag9
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_9.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag10
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_10.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag11
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_11.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag12
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_12.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag13
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_13.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag14
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_14.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag15
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_15.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag16
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_16.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag17
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_17.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag18
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_18.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag19
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_19.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag20
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_20.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag21
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_21.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag22
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_22.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag23
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_23.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag24
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_24.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag25
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_25.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag26
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_26.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag27
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_27.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag28
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_28.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag29
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_29.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag30
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_30.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag31
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_31.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag32
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_32.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag33
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_33.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag34
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_34.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag35
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_35.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag36
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_36.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag37
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_37.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag38
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_38.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag39
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_39.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag40
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_40.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag41
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_41.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag42
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_42.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag43
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_43.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag44
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_44.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag45
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_45.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag46
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_46.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag47
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_47.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag48
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_48.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag49
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_49.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag50
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_50.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag51
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_51.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag52
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_52.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag53
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_53.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag54
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_54.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag55
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_55.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag56
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_56.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag57
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_57.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag58
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_58.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag59
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_59.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag60
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_60.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag61
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_61.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag62
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_62.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag63
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_63.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag64
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_64.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag65
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_65.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag66
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_66.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag67
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_67.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag68
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_68.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag69
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_69.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag70
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_70.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag71
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_71.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag72
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_72.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag73
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_73.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag74
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_74.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag75
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_75.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag76
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_76.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag77
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_77.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag78
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_78.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag79
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_79.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag80
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_80.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag81
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_81.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag82
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_82.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag83
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_83.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag84
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_84.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag85
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_85.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag86
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_86.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag87
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_87.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag88
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_88.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag89
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_89.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag90
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_90.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag91
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_91.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag92
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_92.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag93
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_93.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag94
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_94.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag95
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_95.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag96
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_96.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag97
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_97.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag98
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_98.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag99
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_99.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag100
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_100.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag101
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_101.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag102
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_102.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag103
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_103.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag104
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_104.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag105
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_105.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag106
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_106.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag107
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_107.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag108
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_108.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag109
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_109.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag110
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_110.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag111
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_111.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag112
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_112.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag113
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_113.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag114
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_114.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag115
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_115.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag116
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_116.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag117
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_117.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag118
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_118.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag119
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_119.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag120
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_120.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag121
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_121.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag122
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_122.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag123
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_123.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag124
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_124.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag125
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_125.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag126
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_126.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag127
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_127.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag128
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_128.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag129
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_129.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag130
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_130.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag131
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_131.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag132
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_132.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag133
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_133.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag134
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_134.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag135
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_135.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag136
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_136.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag137
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_137.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag138
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_138.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag139
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_139.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag140
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_140.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag141
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_141.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag142
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_142.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag143
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_143.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag144
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_144.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag145
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_145.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag146
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_146.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag147
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_147.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag148
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_148.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag149
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_149.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag150
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_150.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag151
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_151.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag152
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_152.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag153
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_153.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag154
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_154.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag155
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_155.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag156
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_156.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag157
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_157.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag158
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_158.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag159
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_159.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag160
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_160.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag161
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_161.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag162
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_162.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag163
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_163.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag164
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_164.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag165
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_165.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag166
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_166.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag167
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_167.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag168
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_168.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag169
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_169.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag170
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_170.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag171
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_171.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag172
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_172.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag173
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_173.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag174
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_174.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag175
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_175.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag176
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_176.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag177
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_177.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag178
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_178.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag179
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_179.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag180
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_180.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag181
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_181.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag182
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_182.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag183
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_183.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag184
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_184.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag185
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_185.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag186
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_186.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag187
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_187.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag188
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_188.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag189
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_189.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag190
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_190.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag191
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_191.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag192
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_192.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag193
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_193.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag194
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_194.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag195
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_195.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag196
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_196.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag197
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_197.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag198
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_198.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag199
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_199.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag200
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_200.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag201
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_201.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag202
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_202.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag203
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_203.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag204
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_204.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag205
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_205.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag206
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_206.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag207
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_207.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag208
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_208.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag209
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_209.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag210
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_210.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag211
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_211.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag212
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_212.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag213
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_213.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag214
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_214.png
+      }
+    }
+  }
+}
+
+material Aruco/Tag215
+{
+  technique
+  {
+    pass
+    {
+      lighting off
+      texture_unit
+      {
+        texture tag_215.png
+      }
+    }
+  }
+}

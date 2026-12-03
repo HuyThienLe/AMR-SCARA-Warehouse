@@ -1,0 +1,105 @@
+# ==============================================================================
+# ROS 2 Shelf Geometry & Pick Offsets Configuration (Robot Thật)
+# Bố cục 4 kệ chuẩn in 3D Flat-Pack (tổng 6 mã ArUco kệ, 10 ô chứa hàng):
+#   1. Kệ IN      (ke_in)    : 1 kệ | 2 tầng x 2 cột (4 ô) | 2 mã ArUco dính dưới (#0, #1)
+#   2. Kệ Lưu Kho (ke_1)     : 1 kệ | 2 tầng x 2 cột (4 ô) | 2 mã ArUco dính dưới (#3, #4)
+#   3. Kệ OUT 1   (ke_out_1) : 1 kệ | 1 tầng x 1 cột (1 ô) | 1 mã ArUco (#12)
+#   4. Kệ OUT 2   (ke_out_2) : 1 kệ | 1 tầng x 1 cột (1 ô) | 1 mã ArUco (#15)
+# Đơn vị chuẩn ROS 2 (REP-103): mét (m)
+# ==============================================================================
+
+/**:
+  ros__parameters:
+    # --------------------------------------------------------------------------
+    # 1. Kích thước phủ bì kệ 2 tầng x 2 cột (Kệ IN & Kệ Lưu Kho: 336 x 100 x 200 mm)
+    # --------------------------------------------------------------------------
+    shelf:
+      length_x: 0.336              # Chiều dài tổng 2 cột: 3*8mm + 2*156mm = 336 mm (m)
+      depth_y: 0.100               # Chiều sâu/rộng tổng (m) [100 mm]
+      height_z: 0.200              # Chiều cao tổng (m) [200 mm, 2 tầng dùng]
+      num_columns: 2               # 2 cột (Cột 1, Cột 2)
+      num_levels: 2                # 2 tầng (Tầng 1: Z=0.100m, Tầng 2: Z=0.200m)
+
+      frame_thickness: 0.008       # Bề dày khung chân đứng (8 mm)
+      shelf_thickness: 0.004       # Bề dày tấm mặt kệ (4 mm)
+      column_clear_width: 0.156    # Lọt lòng mỗi ô cột (156 mm)
+      column_pitch: 0.164          # Bước cột - khoảng cách giữa 2 tâm cột (164 mm)
+      clear_height_level1: 0.086   # Thông thủy giữa Tầng 1 và dầm Tầng 2 (86 mm)
+
+      # Tọa độ X của tâm 2 cột so với tâm kệ (m)
+      column_centers_x: [-0.082, 0.082]
+
+      # Cao độ Z mặt trên của từng tầng so với mặt sàn Z=0 (m)
+      level_surface_z:
+        level_1: 0.100             # Tầng 1 (100 mm)
+        level_2: 0.200             # Tầng 2 (200 mm)
+
+    # Kích thước kệ OUT đơn (1 tầng x 1 cột: 172 x 100 x 100 mm, mỗi kệ 1 mã ArUco)
+    out_shelf:
+      length_x: 0.172              # 2*8mm + 1*156mm = 172 mm (m)
+      depth_y: 0.100               # 100 mm (m)
+      height_z: 0.100              # 100 mm (1 tầng)
+      num_columns: 1               # 1 cột / 1 ô
+      num_levels: 1                # 1 tầng (Tầng 1: Z=0.100m)
+      column_centers_x: [0.000]
+
+    # --------------------------------------------------------------------------
+    # 2. Thông số hộp test & Tag ArUco
+    # --------------------------------------------------------------------------
+    box:
+      size_x: 0.050                # 50 mm
+      size_y: 0.050                # 50 mm
+      size_z: 0.050                # 50 mm
+      half_height: 0.025           # 25 mm
+
+    aruco:
+      tag_size_outer: 0.045        # Khung ngoài tag 45 x 45 mm (tấm gá 46 x 46 mm)
+      tag_size_black_core: 0.03214 # Lõi đen ArUco 32.14 x 32.14 mm (dùng cho solvePnP)
+      plate_thickness: 0.003       # Dày tấm gá 3 mm
+      # Vị trí mặt trước tag ArUco trong hệ tọa độ kệ:
+      # (Mép trước kệ = +0.050m; rãnh cắm ở +0.0441..+0.0475m -> mặt trước tag = +0.0473m)
+      front_face_from_shelf_center: 0.0473
+      center_z: 0.073              # Cao độ tâm tag dính dưới mặt Tầng 1 so với mặt sàn Z=0 (73 mm)
+
+    # --------------------------------------------------------------------------
+    # 3. Pick/Place Offsets từ TÂM TAG ArUco -> TÂM HỘP (50x50x50 đặt giữa ô)
+    # --------------------------------------------------------------------------
+    pick_offsets_from_aruco:
+      lateral_offset: 0.000
+      depth_into_shelf: 0.0473     # Lùi 47.3 mm từ mặt trước ArUco vào đúng tâm sâu kệ (Y=0)
+      level_1:
+        box_center_z_world: 0.125  # 0.100 (mặt Tầng 1) + 0.025 (nửa hộp)
+        z_offset_from_tag: 0.052   # 0.125 - 0.073 = +52 mm
+      level_2:
+        box_center_z_world: 0.225  # 0.200 (mặt Tầng 2) + 0.025 (nửa hộp)
+        z_offset_from_tag: 0.152   # 0.225 - 0.073 = +152 mm
+
+    # --------------------------------------------------------------------------
+    # 4. Ánh xạ Tag ID cho 4 kệ thực tế (Tổng 6 mã ArUco kệ)
+    # --------------------------------------------------------------------------
+    shelves:
+      ke_in:
+        name: "Kệ IN"
+        quantity: 1
+        num_levels: 2
+        num_columns: 2
+        tag_ids: [0, 1]            # 2 mã ArUco dính dưới: Cột 1 (#0), Cột 2 (#1)
+      ke_1:
+        name: "Kệ Lưu Kho"
+        quantity: 1
+        num_levels: 2
+        num_columns: 2
+        tag_ids: [3, 4]            # 2 mã ArUco dính dưới: Cột 1 (#3), Cột 2 (#4)
+      ke_out_1:
+        name: "Kệ OUT 1"
+        quantity: 1
+        num_levels: 1
+        num_columns: 1
+        tag_ids: [12]              # 1 mã ArUco (#12)
+      ke_out_2:
+        name: "Kệ OUT 2"
+        quantity: 1
+        num_levels: 1
+        num_columns: 1
+        tag_ids: [15]              # 1 mã ArUco (#15)
+

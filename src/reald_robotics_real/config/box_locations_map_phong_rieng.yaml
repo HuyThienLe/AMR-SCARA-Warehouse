@@ -1,0 +1,37 @@
+boxes:
+  22:
+    model_name: box_id22
+    aruco_id: 22
+    shelf_tag_id: 3
+    rack: Kệ Lưu Kho (Storage)
+    col_name: Cột 1 (Trái khi nhìn vào kệ)
+    tier: t1
+    pose:
+      x: 1.7158
+      y: 0.1307
+      z: 0.125
+      yaw: 0.1745
+  23:
+    model_name: box_id23
+    aruco_id: 23
+    shelf_tag_id: 1
+    rack: Kệ IN (ke_in)
+    col_name: Cột 2
+    tier: t1
+    pose:
+      x: 0.498
+      y: -0.6073
+      z: 0.125
+      yaw: -1.5708
+  24:
+    model_name: box_id24
+    aruco_id: 24
+    shelf_tag_id: 12
+    rack: Kệ OUT 1 (Outbound 1)
+    col_name: Kệ OUT 1
+    tier: tray
+    pose:
+      x: 0.52
+      y: 0.935
+      z: 0.125
+      yaw: 1.7453

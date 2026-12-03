@@ -1,0 +1,73 @@
+boxes:
+  22:
+    model_name: box_id22
+    aruco_id: 22
+    shelf_tag_id: 0
+    rack: Kệ IN (Inbound)
+    col_name: Cột 1 (Trái khi nhìn vào kệ)
+    tier: t1
+    pose:
+      x: 0.6766
+      y: -0.6285
+      z: 0.125
+      yaw: -1.36
+  23:
+    model_name: box_id23
+    aruco_id: 23
+    shelf_tag_id: 4
+    rack: Kệ Lưu Kho (Storage)
+    col_name: Cột 2 (Phải khi nhìn vào kệ)
+    tier: t1
+    pose:
+      x: 1.6797
+      y: -0.025
+      z: 0.125
+      yaw: 0.1
+  24:
+    model_name: box_id24
+    aruco_id: 24
+    shelf_tag_id: null
+    rack: Đang di chuyển
+    col_name: Trên tay gắp
+    tier: t2
+    pose:
+      x: 1.6797
+      y: 0.139
+      z: 0.225
+      yaw: 0.1
+  25:
+    model_name: box_id25
+    aruco_id: 25
+    shelf_tag_id: null
+    rack: Đang di chuyển
+    col_name: Trên tay gắp
+    tier: t2
+    pose:
+      x: 1.6797
+      y: 0.139
+      z: 0.225
+      yaw: 0.1
+  26:
+    model_name: box_id26
+    aruco_id: 26
+    shelf_tag_id: null
+    rack: Đang di chuyển
+    col_name: Trên tay gắp
+    tier: t2
+    pose:
+      x: 1.6797
+      y: 0.139
+      z: 0.225
+      yaw: 0.1
+  27:
+    model_name: box_id27
+    aruco_id: 27
+    shelf_tag_id: 12
+    rack: Kệ OUT 1 (Outbound 1)
+    col_name: Kệ OUT 1
+    tier: tray
+    pose:
+      x: 0.52
+      y: 0.957
+      z: 0.19
+      yaw: 1.5708

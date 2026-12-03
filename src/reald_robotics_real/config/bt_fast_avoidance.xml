@@ -1,0 +1,50 @@
+<!--
+  Behavior Tree tối ưu tránh vật cản nhanh cho Robot thật (Reald Robotics):
+  - Kiểm tra IsPathValid ở 5.0 Hz (0.2s): ngay khi vật cản xuất hiện chặn đường,
+    lập tức tính lại đường vòng A* (SmacPlanner2D) thay vì đợi 1.0s như mặc định.
+  - Làm mới đường mỗi 0.5s (PathExpiringTimer) để né sớm ngay khi vật cản vừa vào vùng inflation.
+  - Khi FollowPath gặp cản trở đột ngột: tính lại đường trước thay vì xóa local_costmap (tránh xóa mất vật cản).
+  - Nếu kẹt hẳn: lùi an toàn 0.18m trước khi xoay hoặc xóa costmap.
+-->
+<root main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+    <RecoveryNode number_of_retries="6" name="NavigateRecovery">
+      <PipelineSequence name="NavigateWithReplanning">
+        <RateController hz="5.0">
+          <RecoveryNode number_of_retries="1" name="ComputePathToPose">
+            <Fallback>
+              <ReactiveSequence>
+                <Inverter>
+                  <PathExpiringTimer seconds="2.0" path="{path}"/>
+                </Inverter>
+                <Inverter>
+                  <GlobalUpdatedGoal/>
+                </Inverter>
+                <IsPathValid path="{path}"/>
+              </ReactiveSequence>
+              <ComputePathToPose goal="{goal}" path="{path}" planner_id="GridBased"/>
+            </Fallback>
+            <ClearEntireCostmap name="ClearGlobalCostmap-Context" service_name="global_costmap/clear_entirely_global_costmap"/>
+          </RecoveryNode>
+        </RateController>
+        <RecoveryNode number_of_retries="1" name="FollowPath">
+          <FollowPath path="{path}" controller_id="FollowPath"/>
+          <ComputePathToPose goal="{goal}" path="{path}" planner_id="GridBased"/>
+        </RecoveryNode>
+      </PipelineSequence>
+      <ReactiveFallback name="RecoveryFallback">
+        <GoalUpdated/>
+        <RoundRobin name="RecoveryActions">
+          <BackUp backup_dist="0.18" backup_speed="0.12"/>
+          <Spin spin_dist="0.80"/>
+          <Sequence name="ClearingActions">
+            <ClearEntireCostmap name="ClearLocalCostmap-Subtree" service_name="local_costmap/clear_entirely_local_costmap"/>
+            <ClearEntireCostmap name="ClearGlobalCostmap-Subtree" service_name="global_costmap/clear_entirely_global_costmap"/>
+          </Sequence>
+          <Wait wait_duration="2"/>
+        </RoundRobin>
+      </ReactiveFallback>
+    </RecoveryNode>
+  </BehaviorTree>
+</root>
+

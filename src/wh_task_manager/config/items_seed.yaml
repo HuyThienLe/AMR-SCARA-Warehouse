@@ -1,0 +1,64 @@
+# items_seed.yaml – Danh mục mặt hàng mẫu chuẩn Đồ Án Tốt Nghiệp (Kho linh kiện & Thiết bị máy tính)
+items:
+  - item_code: "ITEM_20"
+    name: "Laptop Dell Inspiron 15"
+    box_tag_id: 20
+    low_stock_threshold: 1
+
+  - item_code: "ITEM_21"
+    name: "Laptop ASUS Zenbook 14"
+    box_tag_id: 21
+    low_stock_threshold: 1
+
+  - item_code: "ITEM_22"
+    name: "Laptop Lenovo ThinkPad E14"
+    box_tag_id: 22
+    low_stock_threshold: 1
+
+  - item_code: "ITEM_23"
+    name: "Bo Mạch Chủ ASUS ROG Strix"
+    box_tag_id: 23
+    low_stock_threshold: 1
+
+  - item_code: "ITEM_24"
+    name: "Card Đồ Họa MSI Gaming RTX 4060"
+    box_tag_id: 24
+    low_stock_threshold: 1
+
+  - item_code: "ITEM_25"
+    name: "Vi Xử Lý Intel Core i7 14700K"
+    box_tag_id: 25
+    low_stock_threshold: 1
+
+  - item_code: "ITEM_26"
+    name: "Ổ Cứng SSD Samsung 990 Pro 1TB"
+    box_tag_id: 26
+    low_stock_threshold: 1
+
+  - item_code: "ITEM_27"
+    name: "Thanh RAM Kingston Fury 16GB"
+    box_tag_id: 27
+    low_stock_threshold: 1
+
+  - item_code: "ITEM_28"
+    name: "Nguồn Máy Tính Corsair RM750e"
+    box_tag_id: 28
+    low_stock_threshold: 1
+
+  - item_code: "ITEM_29"
+    name: "Màn Hình Dell UltraSharp 24 inch"
+    box_tag_id: 29
+    low_stock_threshold: 1
+
+  - item_code: "ITEM_32"
+    name: "Bàn Phím Cơ Không Dây Logitech G Pro"
+    box_tag_id: 32
+    low_stock_threshold: 1
+
+  - item_code: "ITEM_33"
+    name: "Chuột Gaming Razer DeathAdder V3"
+    box_tag_id: 33
+    low_stock_threshold: 1
+
+
+

@@ -1,0 +1,66 @@
+map_name: map_kho_that.yaml
+home:
+  x: 0.0
+  y: 0.0
+  yaw: 0.0
+  size_m: 0.46
+  label: ⚡ HOME (Tag 45)
+shelves:
+- key: ke_in
+  name: KỆ IN
+  center:
+  - 3.0
+  - -0.46
+  width_m: 0.48
+  depth_m: 0.22
+  is_vertical: false
+  label_side: top
+  theme_color: '#22c55e'
+  tiers: 2
+  cols: 2
+  tag_ids:
+  - 0
+  - 1
+- key: ke_1
+  name: KỆ LƯU KHO
+  center:
+  - 4.37
+  - -0.46
+  width_m: 0.48
+  depth_m: 0.22
+  is_vertical: false
+  label_side: top
+  theme_color: '#2563eb'
+  tiers: 2
+  cols: 2
+  tag_ids:
+  - 3
+  - 4
+- key: ke_out_1
+  name: KỆ OUT 1
+  center:
+  - 2.05
+  - 1.24
+  width_m: 0.28
+  depth_m: 0.22
+  is_vertical: false
+  label_side: bottom
+  theme_color: '#f97316'
+  tiers: 1
+  cols: 1
+  tag_ids:
+  - 12
+- key: ke_out_2
+  name: KỆ OUT 2
+  center:
+  - 5.56
+  - 0.86
+  width_m: 0.22
+  depth_m: 0.28
+  is_vertical: true
+  label_side: left
+  theme_color: '#f97316'
+  tiers: 1
+  cols: 1
+  tag_ids:
+  - 15

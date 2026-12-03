@@ -1,0 +1,368 @@
+slots:
+  0:
+    rack: ke_in
+    col: 1
+    elevation_z: 0.09
+    tag_pose:
+      x: -2.24
+      y: -1.718
+      z: 0.09
+      yaw: 0.0
+    staging_pose:
+      x: -2.24
+      y: -1.4
+      yaw: -1.5708
+    work_pose:
+      x: -2.24
+      y: -1.4
+      yaw: -1.5708
+  1:
+    rack: ke_in
+    col: 2
+    elevation_z: 0.09
+    tag_pose:
+      x: -2.0
+      y: -1.718
+      z: 0.09
+      yaw: 0.0
+    staging_pose:
+      x: -2.0
+      y: -1.4
+      yaw: -1.5708
+    work_pose:
+      x: -2.0
+      y: -1.4
+      yaw: -1.5708
+  2:
+    rack: ke_in
+    col: 3
+    elevation_z: 0.09
+    tag_pose:
+      x: -1.76
+      y: -1.718
+      z: 0.09
+      yaw: 0.0
+    staging_pose:
+      x: -1.76
+      y: -1.4
+      yaw: -1.5708
+    work_pose:
+      x: -1.76
+      y: -1.4
+      yaw: -1.5708
+  3:
+    rack: ke_1
+    col: 1
+    elevation_z: 0.09
+    tag_pose:
+      x: 2.04
+      y: 1.718
+      z: 0.09
+      yaw: 3.1416
+    staging_pose:
+      x: 2.04
+      y: 1.4
+      yaw: 1.5708
+    work_pose:
+      x: 2.04
+      y: 1.4
+      yaw: 1.5708
+  4:
+    rack: ke_1
+    col: 2
+    elevation_z: 0.09
+    tag_pose:
+      x: 1.8
+      y: 1.718
+      z: 0.09
+      yaw: 3.1416
+    staging_pose:
+      x: 1.8
+      y: 1.4
+      yaw: 1.5708
+    work_pose:
+      x: 1.8
+      y: 1.4
+      yaw: 1.5708
+  5:
+    rack: ke_1
+    col: 3
+    elevation_z: 0.09
+    tag_pose:
+      x: 1.56
+      y: 1.718
+      z: 0.09
+      yaw: 3.1416
+    staging_pose:
+      x: 1.56
+      y: 1.4
+      yaw: 1.5708
+    work_pose:
+      x: 1.56
+      y: 1.4
+      yaw: 1.5708
+  6:
+    rack: ke_2
+    col: 1
+    elevation_z: 0.09
+    tag_pose:
+      x: 2.718
+      y: -0.24
+      z: 0.09
+      yaw: 1.5708
+    staging_pose:
+      x: 2.4
+      y: -0.24
+      yaw: 0.0
+    work_pose:
+      x: 2.4
+      y: -0.24
+      yaw: 0.0
+  7:
+    rack: ke_2
+    col: 2
+    elevation_z: 0.09
+    tag_pose:
+      x: 2.718
+      y: 0.0
+      z: 0.09
+      yaw: 1.5708
+    staging_pose:
+      x: 2.4
+      y: 0.0
+      yaw: 0.0
+    work_pose:
+      x: 2.4
+      y: 0.0
+      yaw: 0.0
+  8:
+    rack: ke_2
+    col: 3
+    elevation_z: 0.09
+    tag_pose:
+      x: 2.718
+      y: 0.24
+      z: 0.09
+      yaw: 1.5708
+    staging_pose:
+      x: 2.4
+      y: 0.24
+      yaw: 0.0
+    work_pose:
+      x: 2.4
+      y: 0.24
+      yaw: 0.0
+  9:
+    rack: ke_3
+    col: 1
+    elevation_z: 0.09
+    tag_pose:
+      x: 1.56
+      y: -1.718
+      z: 0.09
+      yaw: 0.0
+    staging_pose:
+      x: 1.56
+      y: -1.4
+      yaw: -1.5708
+    work_pose:
+      x: 1.56
+      y: -1.4
+      yaw: -1.5708
+  10:
+    rack: ke_3
+    col: 2
+    elevation_z: 0.09
+    tag_pose:
+      x: 1.8
+      y: -1.718
+      z: 0.09
+      yaw: 0.0
+    staging_pose:
+      x: 1.8
+      y: -1.4
+      yaw: -1.5708
+    work_pose:
+      x: 1.8
+      y: -1.4
+      yaw: -1.5708
+  11:
+    rack: ke_3
+    col: 3
+    elevation_z: 0.09
+    tag_pose:
+      x: 2.04
+      y: -1.718
+      z: 0.09
+      yaw: 0.0
+    staging_pose:
+      x: 2.04
+      y: -1.4
+      yaw: -1.5708
+    work_pose:
+      x: 2.04
+      y: -1.4
+      yaw: -1.5708
+stations:
+  ke_out_1_slot_1:
+    station: ke_out_1
+    col: 1
+    tag_id: 12
+    elevation_z: 0.15
+    tag_pose:
+      x: -3.518
+      y: 0.2
+      z: 0.09
+      yaw: -1.5708
+    staging_pose:
+      x: -3.2
+      y: 0.2
+      yaw: 3.1416
+    work_pose:
+      x: -3.2
+      y: 0.2
+      yaw: 3.1416
+  ke_out_1_slot_2:
+    station: ke_out_1
+    col: 2
+    tag_id: 13
+    elevation_z: 0.15
+    tag_pose:
+      x: -3.518
+      y: 0.0
+      z: 0.09
+      yaw: -1.5708
+    staging_pose:
+      x: -3.2
+      y: 0.0
+      yaw: 3.1416
+    work_pose:
+      x: -3.2
+      y: 0.0
+      yaw: 3.1416
+  ke_out_1_slot_3:
+    station: ke_out_1
+    col: 3
+    tag_id: 14
+    elevation_z: 0.15
+    tag_pose:
+      x: -3.518
+      y: -0.2
+      z: 0.09
+      yaw: -1.5708
+    staging_pose:
+      x: -3.2
+      y: -0.2
+      yaw: 3.1416
+    work_pose:
+      x: -3.2
+      y: -0.2
+      yaw: 3.1416
+  ke_out_2_slot_1:
+    station: ke_out_2
+    col: 1
+    tag_id: 15
+    elevation_z: 0.15
+    tag_pose:
+      x: -1.1
+      y: 1.718
+      z: 0.09
+      yaw: 3.1416
+    staging_pose:
+      x: -1.1
+      y: 1.4
+      yaw: 1.5708
+    work_pose:
+      x: -1.1
+      y: 1.4
+      yaw: 1.5708
+  ke_out_2_slot_2:
+    station: ke_out_2
+    col: 2
+    tag_id: 16
+    elevation_z: 0.15
+    tag_pose:
+      x: -1.3
+      y: 1.718
+      z: 0.09
+      yaw: 3.1416
+    staging_pose:
+      x: -1.3
+      y: 1.4
+      yaw: 1.5708
+    work_pose:
+      x: -1.3
+      y: 1.4
+      yaw: 1.5708
+  ke_out_2_slot_3:
+    station: ke_out_2
+    col: 3
+    tag_id: 17
+    elevation_z: 0.15
+    tag_pose:
+      x: -1.5
+      y: 1.718
+      z: 0.09
+      yaw: 3.1416
+    staging_pose:
+      x: -1.5
+      y: 1.4
+      yaw: 1.5708
+    work_pose:
+      x: -1.5
+      y: 1.4
+      yaw: 1.5708
+  ke_out_3_slot_1:
+    station: ke_out_3
+    col: 1
+    tag_id: 18
+    elevation_z: 0.15
+    tag_pose:
+      x: 0.2
+      y: 1.718
+      z: 0.09
+      yaw: 3.1416
+    staging_pose:
+      x: 0.2
+      y: 1.4
+      yaw: 1.5708
+    work_pose:
+      x: 0.2
+      y: 1.4
+      yaw: 1.5708
+  ke_out_3_slot_2:
+    station: ke_out_3
+    col: 2
+    tag_id: 19
+    elevation_z: 0.15
+    tag_pose:
+      x: 0.0
+      y: 1.718
+      z: 0.09
+      yaw: 3.1416
+    staging_pose:
+      x: 0.0
+      y: 1.4
+      yaw: 1.5708
+    work_pose:
+      x: 0.0
+      y: 1.4
+      yaw: 1.5708
+  ke_out_3_slot_3:
+    station: ke_out_3
+    col: 3
+    tag_id: 20
+    elevation_z: 0.15
+    tag_pose:
+      x: -0.2
+      y: 1.718
+      z: 0.09
+      yaw: 3.1416
+    staging_pose:
+      x: -0.2
+      y: 1.4
+      yaw: 1.5708
+    work_pose:
+      x: -0.2
+      y: 1.4
+      yaw: 1.5708

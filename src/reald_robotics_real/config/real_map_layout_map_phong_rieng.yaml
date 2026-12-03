@@ -1,0 +1,82 @@
+# Bố trí kệ & trạm HOME chuẩn nằm ngang (quay ngang khớp RViz) cho bản đồ Phòng Riêng (map_phong_rieng.yaml - 125x127 px, 3.75m x 3.81m)
+# Không gian trống chính: x ∈ [-0.50, +1.85], y ∈ [-0.68, +1.10], HOME tại (0.00, 0.00, yaw=0.0 hướng +X sang phải)
+#   1. KỆ IN      : 2 tầng x 2 cột (#0 trái/+x, #1 phải/-x) ngang tường Dưới (Nam)
+#   2. KỆ LƯU KHO : 2 tầng x 2 cột (#3 trái/+y, #4 phải/-y) dọc tường Phải (Đông)
+#   3. KỆ OUT 1   : 1 tầng x 1 ô   (#12)                    ngang tường Trên trái (Bắc)
+#   4. KỆ OUT 2   : 1 tầng x 1 ô   (#15)                    ngang tường Trên phải (Bắc)
+
+map_name: map_phong_rieng.yaml
+# Góc xoay hiển thị mặc định trên Web (-80°) giúp khung phòng đứng thẳng vuông vức
+# (Lưu kho ở trên, OUT 1 & OUT 2 bên trái, Kệ IN bên phải, HOME ở dưới) mà không đổi tọa độ ROS/Nav2.
+default_rotation_deg: -80
+home:
+  x: 0.0
+  y: 0.0
+  yaw: 0.1745
+  angle_deg: -10.0
+  label_side: left
+  size_m: 0.42
+  label: "⚡ HOME (Tag 45)"
+shelves:
+  - key: ke_in
+    name: KỆ IN
+    center:
+      - 0.58
+      - -0.57
+    width_m: 0.42
+    depth_m: 0.18
+    angle_deg: -10.0
+    is_vertical: false
+    label_side: top
+    theme_color: "#22c55e"
+    tiers: 2
+    cols: 2
+    tag_ids:
+      - 1
+      - 0
+  - key: ke_1
+    name: KỆ LƯU KHO
+    center:
+      - 1.73
+      - 0.05
+    width_m: 0.18
+    depth_m: 0.42
+    angle_deg: -10.0
+    is_vertical: true
+    label_side: left
+    theme_color: "#2563eb"
+    tiers: 2
+    cols: 2
+    tag_ids:
+      - 3
+      - 4
+  - key: ke_out_1
+    name: KỆ OUT 1
+    center:
+      - 0.52
+      - 0.935
+    width_m: 0.24
+    depth_m: 0.18
+    angle_deg: -10.0
+    is_vertical: false
+    label_side: bottom
+    theme_color: "#f97316"
+    tiers: 1
+    cols: 1
+    tag_ids:
+      - 12
+  - key: ke_out_2
+    name: KỆ OUT 2
+    center:
+      - 1.12
+      - 1.045
+    width_m: 0.24
+    depth_m: 0.18
+    angle_deg: -10.0
+    is_vertical: false
+    label_side: bottom
+    theme_color: "#f97316"
+    tiers: 1
+    cols: 1
+    tag_ids:
+      - 15

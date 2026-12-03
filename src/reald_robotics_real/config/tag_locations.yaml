@@ -1,0 +1,112 @@
+# Tọa độ kệ thực tế trên bản đồ map_kho_that.yaml
+# Bố cục chuẩn:
+#   1. Kệ IN      : 1 kệ | 2 tầng, 2 cột, 2 mã ArUco dính dưới (#0, #1)
+#   2. Kệ Lưu Kho : 1 kệ | 2 tầng, 2 cột, 2 mã ArUco dính dưới (#3, #4)
+#   3. Kệ OUT 1-2 : 2 kệ | 1 tầng, 1 cột, tổng 2 mã (mỗi kệ 1 mã: #12, #15)
+tags:
+  0:
+    name: Kệ IN - Cột 1 (Trái khi nhìn vào kệ)
+    group: Kệ IN (Inbound)
+    shelf_key: ke_in
+    col: 1
+    tiers: 2
+    target_pose:
+      x: 3.38
+      y: 0.30
+      yaw: -1.49
+    tag_pose:
+      x: 3.39
+      y: -0.21
+      z: 0.073
+  1:
+    name: Kệ IN - Cột 2 (Phải khi nhìn vào kệ)
+    group: Kệ IN (Inbound)
+    shelf_key: ke_in
+    col: 2
+    tiers: 2
+    target_pose:
+      x: 3.22
+      y: 0.29
+      yaw: -1.49
+    tag_pose:
+      x: 3.23
+      y: -0.21
+      z: 0.073
+  3:
+    name: Kệ Lưu Kho - Cột 1 (Trái khi nhìn vào kệ)
+    group: Kệ Lưu Kho (Storage)
+    shelf_key: ke_1
+    col: 1
+    tiers: 2
+    target_pose:
+      x: 4.452
+      y: 0.24
+      yaw: -1.5708
+    tag_pose:
+      x: 4.452
+      y: -0.34
+      z: 0.073
+  4:
+    name: Kệ Lưu Kho - Cột 2 (Phải khi nhìn vào kệ)
+    group: Kệ Lưu Kho (Storage)
+    shelf_key: ke_1
+    col: 2
+    tiers: 2
+    target_pose:
+      x: 4.288
+      y: 0.24
+      yaw: -1.5708
+    tag_pose:
+      x: 4.288
+      y: -0.34
+      z: 0.073
+  12:
+    name: Kệ OUT 1
+    group: Kệ OUT 1 (Outbound 1)
+    shelf_key: ke_out_1
+    col: 1
+    tiers: 1
+    target_pose:
+      x: 2.05
+      y: 0.58
+      yaw: 1.5708
+    tag_pose:
+      x: 2.05
+      y: 1.12
+      z: 0.073
+  15:
+    name: Kệ OUT 2
+    group: Kệ OUT 2 (Outbound 2)
+    shelf_key: ke_out_2
+    col: 1
+    tiers: 1
+    target_pose:
+      x: 4.88
+      y: 0.86
+      yaw: 0.0
+    tag_pose:
+      x: 5.44
+      y: 0.86
+      z: 0.073
+  21:
+    name: Trạm Sạc / Vị trí HOME
+    group: Trạm Sạc (Charging Station)
+    target_pose:
+      x: 0.0
+      y: 0.0
+      yaw: 0.0
+    tag_pose:
+      x: -0.25
+      y: 0.0
+      z: 0.15
+  45:
+    name: Trạm Sạc / Vị trí HOME (Tag 45)
+    group: Trạm Sạc (Charging Station)
+    target_pose:
+      x: 0.0
+      y: 0.0
+      yaw: 0.0
+    tag_pose:
+      x: -0.25
+      y: 0.0
+      z: 0.15

@@ -1,0 +1,37 @@
+boxes:
+  22:
+    model_name: box_id22
+    aruco_id: 22
+    shelf_tag_id: 0
+    rack: Kệ IN (ke_in)
+    col_name: Cột 1
+    tier: t1
+    pose:
+      x: 0.662
+      y: -0.6073
+      z: 0.125
+      yaw: -1.5708
+  23:
+    model_name: box_id23
+    aruco_id: 23
+    shelf_tag_id: 1
+    rack: Kệ IN (ke_in)
+    col_name: Cột 2
+    tier: t1
+    pose:
+      x: 0.498
+      y: -0.6073
+      z: 0.125
+      yaw: -1.5708
+  24:
+    model_name: box_id24
+    aruco_id: 24
+    shelf_tag_id: 0
+    rack: Kệ IN (ke_in)
+    col_name: Cột 1
+    tier: t2
+    pose:
+      x: 0.662
+      y: -0.6073
+      z: 0.225
+      yaw: -1.5708

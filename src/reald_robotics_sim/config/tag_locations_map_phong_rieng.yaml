@@ -1,0 +1,114 @@
+# Tọa độ 4 kệ & trạm HOME mô phỏng đồng bộ 1:1 với bản đồ Phòng Riêng thực (map_phong_rieng.yaml, tường nghiêng +10°)
+# Bố cục 4 kệ quanh phòng riêng (khớp 100% với real_map_layout_map_phong_rieng.yaml & warehouse_phong_rieng.world):
+#   1. Kệ IN      : tường Dưới (Nam, +10°)   | 2 tầng, 2 cột (#0 trái, #1 phải, yaw=-80°)
+#   2. Kệ Lưu Kho : tường Phải (Đông, +100°) | 2 tầng, 2 cột (#3 trái, #4 phải, yaw=+10°)
+#   3. Kệ OUT 1   : tường Trên trái (+190°)  | 1 tầng, 1 cột (#12, yaw=+100°)
+#   4. Kệ OUT 2   : tường Trên phải (+190°)  | 1 tầng, 1 cột (#15, yaw=+100°)
+#   5. HOME       : (0.00, 0.00, yaw=+10° = +0.1745 rad)
+tags:
+  0:
+    name: Kệ IN - Cột 1 (Trái khi nhìn vào kệ)
+    group: Kệ IN (Inbound)
+    shelf_key: ke_in
+    col: 1
+    tiers: 2
+    target_pose:
+      x: 0.5935
+      y: -0.1743
+      yaw: -1.3963
+    tag_pose:
+      x: 0.6525
+      y: -0.5092
+      z: 0.073
+  1:
+    name: Kệ IN - Cột 2 (Phải khi nhìn vào kệ)
+    group: Kệ IN (Inbound)
+    shelf_key: ke_in
+    col: 2
+    tiers: 2
+    target_pose:
+      x: 0.4320
+      y: -0.2028
+      yaw: -1.3963
+    tag_pose:
+      x: 0.4910
+      y: -0.5377
+      z: 0.073
+  3:
+    name: Kệ Lưu Kho - Cột 1 (Trái khi nhìn vào kệ)
+    group: Kệ Lưu Kho (Storage)
+    shelf_key: ke_1
+    col: 1
+    tiers: 2
+    target_pose:
+      x: 1.3343
+      y: 0.0635
+      yaw: 0.1745
+    tag_pose:
+      x: 1.6692
+      y: 0.1225
+      z: 0.073
+  4:
+    name: Kệ Lưu Kho - Cột 2 (Phải khi nhìn vào kệ)
+    group: Kệ Lưu Kho (Storage)
+    shelf_key: ke_1
+    col: 2
+    tiers: 2
+    target_pose:
+      x: 1.3628
+      y: -0.0980
+      yaw: 0.1745
+    tag_pose:
+      x: 1.6977
+      y: -0.0390
+      z: 0.073
+  12:
+    name: Kệ OUT 1
+    group: Kệ OUT 1 (Outbound 1)
+    shelf_key: ke_out_1
+    col: 1
+    tiers: 1
+    target_pose:
+      x: 0.5873
+      y: 0.5536
+      yaw: 1.7453
+    tag_pose:
+      x: 0.5282
+      y: 0.8884
+      z: 0.073
+  15:
+    name: Kệ OUT 2
+    group: Kệ OUT 2 (Outbound 2)
+    shelf_key: ke_out_2
+    col: 1
+    tiers: 1
+    target_pose:
+      x: 1.1873
+      y: 0.6636
+      yaw: 1.7453
+    tag_pose:
+      x: 1.1282
+      y: 0.9984
+      z: 0.073
+  21:
+    name: Trạm Sạc / Vị trí HOME
+    group: Trạm Sạc (Charging Station)
+    target_pose:
+      x: 0.0
+      y: 0.0
+      yaw: 0.1745
+    tag_pose:
+      x: -0.4727
+      y: -0.0834
+      z: 0.15
+  45:
+    name: Trạm Sạc / Vị trí HOME (Tag 45)
+    group: Trạm Sạc (Charging Station)
+    target_pose:
+      x: 0.0
+      y: 0.0
+      yaw: 0.1745
+    tag_pose:
+      x: -0.4727
+      y: -0.0834
+      z: 0.15

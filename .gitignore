@@ -1,0 +1,39 @@
+# ROS 2 / colcon build artifacts
+build/
+install/
+log/
+
+# Release archives & local backups
+release/
+.legacy_backup/
+
+# PlatformIO / Arduino build caches
+.pio/
+firmware/**/.pio/
+
+# IDE & editor files (prevents 1.2GB .vscode/browse.vc.db!)
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# Runtime databases & logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.bag
+
+# OS clutter
+.DS_Store
+Thumbs.db
